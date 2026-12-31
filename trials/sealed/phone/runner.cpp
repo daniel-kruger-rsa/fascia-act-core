@@ -12,7 +12,7 @@ struct Bytes : jsi::Buffer {
   size_t size() const override { return d.size(); }
   const uint8_t* data() const override { return reinterpret_cast<const uint8_t*>(d.data()); }
 };
-int main(int argc, char** argv) {
+extern "C" int run(int argc, char** argv) {
   auto b = std::make_shared<Bytes>();
   std::ifstream f(argv[1], std::ios::binary);
   b->d.assign(std::istreambuf_iterator<char>(f), {});
@@ -37,6 +37,7 @@ int main(int argc, char** argv) {
   try {
     rt->evaluateJavaScript(b, "trial");
     rt->drainMicrotasks();
+    return 0;
   } catch (const std::exception& e) {
     printf("FAILED %s\n", e.what());
     return 1;

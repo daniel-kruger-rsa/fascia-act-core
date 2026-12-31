@@ -8,7 +8,8 @@ BIN=$(ls -d ~/fascia-build/sdk/ndk/*/toolchains/llvm/prebuilt/linux-x86_64/bin)
 for p in ${1:-arm64-v8a:aarch64 x86_64:x86_64}; do
   abi=${p%%:*}; cpu=${p##*:}; out=build/$abi; mkdir -p $out
   L="$H/prefab/modules/hermesvm/libs/android.$abi/libhermesvm.so $J/jni/$abi/libjsi.so"
-  $BIN/$cpu-linux-android28-clang++ -std=c++20 -O2 -I$H/prefab/modules/hermesvm/include -I$J/prefab/modules/jsi/include runner.cpp $L -o $out/runner
+  $BIN/$cpu-linux-android28-clang++ -std=c++20 -O2 -shared -fPIC -I$H/prefab/modules/hermesvm/include -I$J/prefab/modules/jsi/include runner.cpp $L -o $out/librunner.so
+  $BIN/$cpu-linux-android28-clang -O2 launcher.c -ldl -o $out/runner
   cp $L $J/jni/$abi/libc++_shared.so $J/jni/$abi/libfbjni.so $out/
 done
 ls -l build/*
