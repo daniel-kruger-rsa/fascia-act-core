@@ -10,11 +10,11 @@ Yes, with native code on the phone. In the app's JavaScript it is far too slow.
 
 | Measured 31 December 2026 | JavaScript (the app's Hermes engine) | Native (Rust `bulletproofs` 5.0.0) |
 | --- | --- | --- |
-| Make one proof (two amounts, 32 bits) | 6,200 to 13,300 ms | 7.6 ms |
-| Check one proof | 850 to 1,590 ms | 1.0 to 1.1 ms |
-| Check one P-256 signature | 52 to 107 ms | not measured |
+| Make one proof (two amounts, 32 bits) | 7,050 to 7,200 ms | 14 ms |
+| Check one proof | 900 to 1,000 ms | 2 ms |
+| Check one P-256 signature | 57 ms | not measured |
 
-Two runs each in an Android emulator **on a PC**; the slower one while the PC was busy. No phone was connected; expect a phone to be slower.
+On a Samsung Galaxy S21 Ultra (SM-G998B, Android 15), two complete runs, medians. This was a top model in 2021; expect a cheap phone to be slower. An Android emulator on a PC gave 6,200 to 13,300 ms and 7.6 ms for making a proof.
 
 | | Sealed | `fascia-act/1` |
 | --- | --- | --- |
