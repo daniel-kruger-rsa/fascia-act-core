@@ -1,6 +1,6 @@
 # @fascia/act-core
 
-The rules of ACT, the Active Contribution Token: a community's own way of keeping track of what its
+The rules of ACT, the Agreed Community Token: a community's own way of keeping track of what its
 members do for one another. One ACT is one minute. All the accounts in a community always add up to zero.
 
 This package makes, checks and replays the signed acts that move ACT. Phones, the ACT service and the
