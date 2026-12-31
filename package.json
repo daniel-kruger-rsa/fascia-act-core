@@ -1,0 +1,23 @@
+{
+  "name": "@fascia/act-core",
+  "version": "0.1.0",
+  "description": "The rules of ACT, a community's mutual credit: makes, checks and replays signed acts. No clock, no network, no storage.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js", "./schemas/policy.json": "./schemas/policy.json", "./package.json": "./package.json" },
+  "bin": { "act-replay": "bin/act-replay.js" },
+  "files": ["src", "bin", "schemas", "vectors", "docs", "LICENSE", "NOTICE"],
+  "repository": { "type": "git", "url": "git+https://github.com/daniel-kruger-rsa/fascia-act-core.git" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "vectors": "node scripts/make-vectors.js",
+    "measure": "node scripts/measure.js",
+    "simulate": "node scripts/simulate.js"
+  },
+  "dependencies": {
+    "@fascia/passport-core": "github:daniel-kruger-rsa/fascia-passport-core#667aed3bde72cf48727a27ad89e9d57976457532"
+  },
+  "devDependencies": { "ajv": "8.20.0" }
+}

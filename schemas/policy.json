@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fascia ACT policy, fascia.act/1",
+  "description": "The document a community's Community Agent signs and publishes at Fascia Identity to turn ACT on. Amounts are whole ACT; one ACT is one minute. checkPolicy also requires raised_limit_max to be at least member_limit. A change takes effect at least 14 days after it is published; the first may start at once.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["kind", "schema", "rules", "active", "effective_from", "rate_per_hour", "rates", "jobs", "goods", "member_limit", "raised_limit_max", "shared", "pass_on_from", "levy_bp"],
+  "properties": {
+    "kind": { "const": "policy-profile" },
+    "schema": { "const": "fascia.act/1" },
+    "rules": { "const": "fascia-act/1", "description": "The version of the rules the community's ledger follows." },
+    "active": { "type": "boolean", "description": "False stops new accounts, holds and allowances. What is in progress finishes." },
+    "effective_from": { "type": "integer", "minimum": 0, "maximum": 9007199254740991, "description": "Unix seconds." },
+    "rate_per_hour": { "const": 60, "description": "The normal rate, so that one ACT stays one minute." },
+    "rates": { "type": "object", "description": "Other rates an hour, by category.", "propertyNames": { "$ref": "#/$defs/category" }, "additionalProperties": { "type": "integer", "minimum": 30, "maximum": 120 } },
+    "jobs": { "type": "object", "description": "Fixed amounts for jobs that are not timed, by category.", "propertyNames": { "$ref": "#/$defs/category" }, "additionalProperties": { "type": "integer", "minimum": 5, "maximum": 480 } },
+    "goods": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["open", "max_per_sale", "barred"],
+      "properties": {
+        "open": { "type": "boolean", "description": "Whether members may sell goods for ACT." },
+        "max_per_sale": { "type": "integer", "minimum": 0, "maximum": 1200 },
+        "barred": { "type": "array", "items": { "$ref": "#/$defs/category" }, "description": "Categories this community bars, on top of the network's list." }
+      }
+    },
+    "member_limit": { "type": "integer", "minimum": 0, "maximum": 1200, "description": "How far below zero a member may go." },
+    "raised_limit_max": { "type": "integer", "minimum": 0, "maximum": 2400, "description": "The most a steward may allow one member." },
+    "shared": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["limit", "cover_per_quarter"],
+      "properties": {
+        "limit": { "type": "integer", "minimum": 0, "maximum": 9007199254740991, "description": "How far below zero the shared account may go. The rules also cap it at 120 for each open member's account." },
+        "cover_per_quarter": { "type": "integer", "minimum": 0, "maximum": 9007199254740991, "description": "The most one member may be covered for in 90 days. 0 turns covering off." }
+      }
+    },
+    "pass_on_from": { "type": "integer", "minimum": 0, "maximum": 9007199254740991, "description": "The balance from which the app suggests passing some on. The rules do not use it." },
+    "levy_bp": { "type": "integer", "minimum": 0, "maximum": 1000, "description": "Hundredths of a per cent added to each payment for the shared account, paid by the receiver." }
+  },
+  "$defs": { "category": { "type": "string", "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$" } }
+}

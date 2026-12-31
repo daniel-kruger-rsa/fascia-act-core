@@ -1,0 +1,434 @@
+{
+ "note": "Each entry follows the first `after` entries of ledger.json, and is refused with `code`.",
+ "cases": [
+  {
+   "name": "the same act again",
+   "after": 9,
+   "code": "repeat",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+     "kind": "hold",
+     "seq": 2,
+     "prev": "sha256-OHB3V3nYDNtLwbVz3WQAmz490VJrhHndUKf-QrQ07PA",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801440008,
+     "to": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+     "engagement_id": "dc9e3e68-902c-45db-86dd-9961066fc829",
+     "terms": {
+      "type": "time",
+      "minutes": 120,
+      "rate": 60
+     },
+     "expires_at": 1804032007,
+     "max": 126,
+     "cover": "sha256-sck1Nefu09H_5mxS5ld0hUo4KF5GSSX7iE1VlVtLGEs",
+     "ledger": "sha256-LvUHD86n0sT1Qnq2hdWVLJ4cttX66y0DPSb-vLU8ERk"
+    },
+    "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+    "sig": "YYolvYnCqdOzIljjT2cu6uA1L-kQwjTFOsR-cv86W3ML1koZr5c1GHFiu51Hr9SQAqXgIZlzuswnOThudGs4Hw",
+    "opened": {
+     "cover": {
+      "salt": "RSXwdXGhOvZqIYXAOD5P5A",
+      "amount": 0,
+      "allowance": null
+     },
+     "ledger": {
+      "salt": "-4GcS4ZtqNvCj8lNKK98mg",
+      "balance": 0,
+      "held": 126,
+      "limit": 600
+     }
+    }
+   }
+  },
+  {
+   "name": "an amount changed after signing",
+   "after": 9,
+   "code": "signature_wrong",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+     "kind": "hold",
+     "seq": 2,
+     "prev": "sha256-OHB3V3nYDNtLwbVz3WQAmz490VJrhHndUKf-QrQ07PA",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801440008,
+     "to": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+     "engagement_id": "dc9e3e68-902c-45db-86dd-9961066fc829",
+     "terms": {
+      "type": "time",
+      "minutes": 120,
+      "rate": 60
+     },
+     "expires_at": 1804032007,
+     "max": 1,
+     "cover": "sha256-sck1Nefu09H_5mxS5ld0hUo4KF5GSSX7iE1VlVtLGEs",
+     "ledger": "sha256-LvUHD86n0sT1Qnq2hdWVLJ4cttX66y0DPSb-vLU8ERk"
+    },
+    "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+    "sig": "YYolvYnCqdOzIljjT2cu6uA1L-kQwjTFOsR-cv86W3ML1koZr5c1GHFiu51Hr9SQAqXgIZlzuswnOThudGs4Hw",
+    "opened": {
+     "cover": {
+      "salt": "RSXwdXGhOvZqIYXAOD5P5A",
+      "amount": 0,
+      "allowance": null
+     },
+     "ledger": {
+      "salt": "-4GcS4ZtqNvCj8lNKK98mg",
+      "balance": 0,
+      "held": 126,
+      "limit": 600
+     }
+    }
+   }
+  },
+  {
+   "name": "a second act for the same place",
+   "after": 9,
+   "code": "two_histories",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+     "kind": "cancel",
+     "seq": 2,
+     "prev": "sha256-OHB3V3nYDNtLwbVz3WQAmz490VJrhHndUKf-QrQ07PA",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801440008,
+     "hold": "sha256-Y7XAmzGpoOk0Bmm3ow-vwCPM2_L8fP6r_EDJhJxh4Ds",
+     "ledger": "sha256-I-i4FETPQ7WlsakacBjUI_aPR5EIMh3A5SF9jf_vbTw"
+    },
+    "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+    "sig": "WvjEsIblPgwS22_S61O5Ik0pM2Ysa-oGXXGZlOQRX7plp_BmyaYyYtWH9osZ8OXbMGiwE0eXQARUMFWddJ2beQ",
+    "opened": {
+     "ledger": {
+      "salt": "UaWBcitB1LtZ0my2jHicvw",
+      "balance": 0,
+      "held": 0,
+      "limit": 600
+     }
+    }
+   }
+  },
+  {
+   "name": "signed by another key",
+   "after": 9,
+   "code": "key_wrong",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+     "kind": "cancel",
+     "seq": 3,
+     "prev": "sha256-Y7XAmzGpoOk0Bmm3ow-vwCPM2_L8fP6r_EDJhJxh4Ds",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801440009,
+     "hold": "sha256-Y7XAmzGpoOk0Bmm3ow-vwCPM2_L8fP6r_EDJhJxh4Ds",
+     "ledger": "sha256-I-i4FETPQ7WlsakacBjUI_aPR5EIMh3A5SF9jf_vbTw"
+    },
+    "key": "did:key:zDnaectvzm9WFhawH5ZbR6nB61qDVHZRnxM2513EAe6V5mvNA",
+    "sig": "zqdis6KAgi-5Di_HoByMXOI6Ou7B3IKDY_c6QRHIrHRmRXUUho2VmcKOMZBs7AYagscn-qDRVUu8zr6ZODTQSg",
+    "opened": {
+     "ledger": {
+      "salt": "UaWBcitB1LtZ0my2jHicvw",
+      "balance": 0,
+      "held": 0,
+      "limit": 600
+     }
+    }
+   }
+  },
+  {
+   "name": "a balance higher than it is",
+   "after": 10,
+   "code": "ledger_wrong",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+     "kind": "release",
+     "seq": 3,
+     "prev": "sha256-Y7XAmzGpoOk0Bmm3ow-vwCPM2_L8fP6r_EDJhJxh4Ds",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801440009,
+     "hold": "sha256-Y7XAmzGpoOk0Bmm3ow-vwCPM2_L8fP6r_EDJhJxh4Ds",
+     "claim": "sha256-pgFLyfRkePIBKPISY1BfmkwUOjn4tPgvwuoYboL0r-A",
+     "amount": 120,
+     "ledger": "sha256-Ll2GiR7DtNhZkiHp79lGh1VUW5IpHI-0C8zenzYToiA"
+    },
+    "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+    "sig": "_H-3E8Lo4mu_PLBsbqST3RglWIbwI-5S_UUVI_6MpF8_A66PC9HgzVrf_zX-Vg8zZhEqDS2QrAyQOtznsBpAxA",
+    "opened": {
+     "ledger": {
+      "salt": "InZCgxv_UkiMN438v7CsNw",
+      "balance": 0,
+      "held": 0,
+      "limit": 600
+     }
+    }
+   }
+  },
+  {
+   "name": "a ledger shown that was not the one signed",
+   "after": 10,
+   "code": "opened_wrong",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+     "kind": "release",
+     "seq": 3,
+     "prev": "sha256-Y7XAmzGpoOk0Bmm3ow-vwCPM2_L8fP6r_EDJhJxh4Ds",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801440009,
+     "hold": "sha256-Y7XAmzGpoOk0Bmm3ow-vwCPM2_L8fP6r_EDJhJxh4Ds",
+     "claim": "sha256-pgFLyfRkePIBKPISY1BfmkwUOjn4tPgvwuoYboL0r-A",
+     "amount": 120,
+     "ledger": "sha256-5QAFyzGIyWZzevNhiz4loxgIZ-Vb7txcqYhn9plxEbs"
+    },
+    "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+    "sig": "g4olMILWocT5QJHucdwDijgtBoRqirLnLUPCn-nbxkFk46Ue-lpWQGbFAbRWH2YBkJGtNqI43CuHF55vs6TgpQ",
+    "opened": {
+     "ledger": {
+      "salt": "InZCgxv_UkiMN438v7CsNw",
+      "balance": 0,
+      "held": 0,
+      "limit": 600
+     }
+    }
+   }
+  },
+  {
+   "name": "released twice",
+   "after": 11,
+   "code": "not_claimed",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+     "seq": 4,
+     "prev": "sha256-m2Q4rtqld4Ul3eFWP6_g6_DCiMTuRc5Etzbcohsn_NM",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801440011,
+     "kind": "release",
+     "hold": "sha256-Y7XAmzGpoOk0Bmm3ow-vwCPM2_L8fP6r_EDJhJxh4Ds",
+     "claim": "sha256-pgFLyfRkePIBKPISY1BfmkwUOjn4tPgvwuoYboL0r-A",
+     "amount": 120,
+     "ledger": "sha256-M8K43MXMEHjv_KYzZilHQN99KTgCbnJ2jtmbzE3W4Ec"
+    },
+    "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+    "sig": "oJ8HhUX_i_0PhSoIyYuC2kJaWX0EJZ9YPqSO1tMZ_qRx2pYf9PQLrEx7QGFSOKdPsD8x6U2xKnq5dgTA_jI4Eg",
+    "opened": {
+     "ledger": {
+      "salt": "NUa0bpIMLNkHhfMz7EnqQw",
+      "balance": -126,
+      "held": 0,
+      "limit": 600
+     }
+    }
+   }
+  },
+  {
+   "name": "signing before receiving what is waiting",
+   "after": 11,
+   "code": "receipt_first",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+     "seq": 3,
+     "prev": "sha256-pgFLyfRkePIBKPISY1BfmkwUOjn4tPgvwuoYboL0r-A",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801440011,
+     "kind": "gift",
+     "amount": 1,
+     "ledger": "sha256-KJmysjg7xZYNVkFH34dnuPD83czDjd0uKaem5jH9uPk"
+    },
+    "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+    "sig": "odSKsQSll0WktI77dO3k1cAHnnFDbtoxUTiR_xLvrB5pg3LyjUoGfTfk5bH_jRJPmCVJ-3BuhwWgxGxInwazfQ",
+    "opened": {
+     "ledger": {
+      "salt": "NUa0bpIMLNkHhfMz7EnqQw",
+      "balance": 0,
+      "held": 0,
+      "limit": 600
+     }
+    }
+   }
+  },
+  {
+   "name": "received twice",
+   "after": 12,
+   "code": "receipt_wrong",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+     "seq": 4,
+     "prev": "sha256-lQwtB8GfihcrFQ3EorRGicwNPbAwWJ5Odt4n1NOljFw",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801440012,
+     "kind": "receipt",
+     "names": [
+      "sha256-m2Q4rtqld4Ul3eFWP6_g6_DCiMTuRc5Etzbcohsn_NM"
+     ],
+     "ledger": "sha256-vGiJp_iXQcAV2BcVwfVNn5HgOlh1aeUGKolQ7h9TdGo"
+    },
+    "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+    "sig": "IQzFJB2BhJXW9RZY34Kg7G620yZFqD-lt8khry0yqgwnsk0MLuMxu7-uri_hOTjQpQJcjM6gOudVoTaRBTdqzg",
+    "opened": {
+     "ledger": {
+      "salt": "xI0lTLouw6YcdZSK5cpGbQ",
+      "balance": 120,
+      "held": 0,
+      "limit": 600
+     }
+    }
+   }
+  },
+  {
+   "name": "over the limit",
+   "after": 23,
+   "code": "over_limit",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+     "seq": 5,
+     "prev": "sha256-pxhPvTwdqp2nVgyBcdOm0VB3pRJRl2O2H_sbrFc8pVo",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801440023,
+     "kind": "hold",
+     "to": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+     "engagement_id": "9506db10-b058-4962-8e98-4b4d6a8b4a1f",
+     "terms": {
+      "type": "time",
+      "minutes": 60,
+      "rate": 60
+     },
+     "expires_at": 1801526422,
+     "max": 63,
+     "cover": "sha256-5vTM-rpOPemwecijjddUFzsB_Gm3MH2ugy72qmW6PfI",
+     "ledger": "sha256-GsDJZNwT1sNRJ2DPkqNuJeabYMPCM-ewTfd9M5sDQ0A"
+    },
+    "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+    "sig": "GxAHp4Af09tYwV8vYukg5VfWM-Bx79qkiTcyhzBKz6Q8b2gS6xACIU_Gcc87SmJkVwPtUzMAROEH6dJUO5vjnQ",
+    "opened": {
+     "ledger": {
+      "salt": "D5tu1fFq2WAvBqFelIfDvw",
+      "balance": -126,
+      "held": 441,
+      "limit": 600
+     },
+     "cover": {
+      "salt": "1nfUCAYzjsOk3rcyPLOHZQ",
+      "amount": 0,
+      "allowance": null
+     }
+    }
+   }
+  },
+  {
+   "name": "a release by someone who is no steward",
+   "after": 30,
+   "code": "not_steward",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+     "seq": 7,
+     "prev": "sha256-YQ6lftHo48TJucmc_MCIjwOBhPspsvmmlkKP2paSRX8",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801440030,
+     "kind": "release",
+     "hold": "sha256-LmdHZ8zqTM9-nnZWnBZNJkqyZKmymioPwKMlTkIHcrc",
+     "claim": "sha256-fQjOy820QKH-iLqD8Wj4qdpQgVpaSEYAI9S8qD4AcPo",
+     "amount": 60,
+     "ledger": "sha256-lIxp1BKweOeJaaztSfIxke91olredV2eaRcit-ZeeKY"
+    },
+    "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+    "sig": "0dp-rtExXdmiosu9xtNiNhFuvGWqf3wuHOe7DTRl9h8Tyj4XXR2P3D_x6dWs56qQRziELfSBtP2u8Y1LyjnMLQ",
+    "opened": {
+     "ledger": {
+      "salt": "hm2n3hgw101-1wwZeR441g",
+      "balance": -159,
+      "held": 441,
+      "limit": 600
+     }
+    }
+   }
+  },
+  {
+   "name": "signed by the phone that was replaced",
+   "after": 40,
+   "code": "key_wrong",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+     "kind": "gift",
+     "seq": 16,
+     "prev": "sha256-uGF4gNmYHrVJAR4XMwtQNaY8rT8QLPaowqMzR8PLsOA",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801958440,
+     "amount": 1,
+     "ledger": "sha256-LUaS3BN0-CZQuzvDilov1yVKHHzk6HMugo8NN0J12Mo"
+    },
+    "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+    "sig": "GS9DHMl6-3oaGW9qFxqq57_Z66p4eGnwJU-dllzLem1FDwNeWZ21mPWEEDgV76VBnd_SWC0HhI79KldThtulUA",
+    "opened": {
+     "ledger": {
+      "salt": "DWgDUqnkuNvn62O7x-R2Sw",
+      "balance": 60,
+      "held": 0,
+      "limit": 600
+     }
+    }
+   }
+  },
+  {
+   "name": "paying before the restoration counts",
+   "after": 41,
+   "code": "account_waiting",
+   "entry": {
+    "act": {
+     "v": "fascia-act/1",
+     "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+     "account": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+     "seq": 8,
+     "prev": "sha256-m9sZMVSSGqdKBKW5JABnKvcgE3IlJPOza_BYFbsyb3A",
+     "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+     "at": 1801958441,
+     "kind": "gift",
+     "amount": 1,
+     "ledger": "sha256-JYczhNfXwOnmLuIs5o7SJHaO5rFcWYY-tTBdRHyYiEg"
+    },
+    "key": "did:key:zDnaex8Zbd7FhPBACuVivAZAWXgxpT87fK1XdDEJZBjeWqDfm",
+    "sig": "-TVQ6tsHdK3Gqa92Vld8S0ovq_c9QbkLEPeS0tJjPfsBZ6t1lSr9T7NEnCiLB-O5FMICTtVOD3kM0YttaVjuTA",
+    "opened": {
+     "ledger": {
+      "salt": "wKzI9JJmJ_1T9DhF41NwJQ",
+      "balance": 75,
+      "held": 0,
+      "limit": 600
+     }
+    }
+   }
+  }
+ ]
+}

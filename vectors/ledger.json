@@ -1,0 +1,1259 @@
+{
+ "note": "Replay the entries in order. Every one is accepted, and the result is `expect`.",
+ "communityId": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+ "communityKey": "did:key:zDnaebvqKGjhrkMSCMBx7kHvj6uvDkwZ9zVLPSJvtS3pGb2Wh",
+ "entries": [
+  {
+   "policy": {
+    "kind": "policy-profile",
+    "schema": "fascia.act/1",
+    "rules": "fascia-act/1",
+    "active": true,
+    "effective_from": 1801440000,
+    "rate_per_hour": 60,
+    "rates": {
+     "service.repair.electrical": 90
+    },
+    "jobs": {
+     "service.garden.lawn": 45
+    },
+    "goods": {
+     "open": true,
+     "max_per_sale": 600,
+     "barred": []
+    },
+    "member_limit": 600,
+    "raised_limit_max": 1800,
+    "shared": {
+     "limit": 3000,
+     "cover_per_quarter": 600
+    },
+    "pass_on_from": 1200,
+    "levy_bp": 500
+   },
+   "at": 1801440000,
+   "sig": "xpi77kfaRUqe0u_e_7P_0DNUoZ3gZYnLnoUSo8figBgq-TRzC1xAVOEVeR9_SK3Iv4cH9Se6oTHvIeneUkmjMw"
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "407ab351-b0a8-442c-8150-0c69dda4d607",
+    "kind": "open",
+    "seq": 1,
+    "prev": null,
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440001,
+    "role": "shared",
+    "ledger": "sha256-XZdFWa8cgq6BebjTt8C4fKGXG-9mD0fQDYOtcKznYKk"
+   },
+   "key": "did:key:zDnaebvqKGjhrkMSCMBx7kHvj6uvDkwZ9zVLPSJvtS3pGb2Wh",
+   "sig": "OzFAfBnAzHRwR_QFZgLOYag2EoSQYU4sph46YRaNCnwHL-8GjBwNVhu2jelMvcADihK12c8YtIiS3iUvgAAufg",
+   "opened": {
+    "ledger": {
+     "salt": "Wy526q3rDzWPsAeTlFqVuw",
+     "balance": 0,
+     "held": 0,
+     "limit": 3000
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "ef1d93da-9821-4479-8b33-9d4fd6d9f50f",
+    "kind": "open",
+    "seq": 1,
+    "prev": null,
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440002,
+    "role": "member",
+    "card": "sha256-uCK0h-VzhW6_c-OGX5reeKGAk-pcJkRE34fSd9hPMd0",
+    "ledger": "sha256-DpLIQ5oktLgujPcO1yHh9y1lL96RxvcF1rmzvpzD2SM"
+   },
+   "key": "did:key:zDnaevTud7kaYUw7HZbZo6MeCFA6zbenm9NG7RvEGFvR9LS6i",
+   "sig": "ILVlXfXl-FLO_LkMSYLPc_Smx_wZna2_fh5Sn6S0M418ymtC0OZXqStsik9550bYH-LEulcrRtcSv-2fMNkj-g",
+   "opened": {
+    "ledger": {
+     "salt": "yezuBStrs1YoFrfOz4Czqg",
+     "balance": 0,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "8b154355-acd0-4f39-865c-2f9bd1f346b2",
+    "kind": "open",
+    "seq": 1,
+    "prev": null,
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440003,
+    "role": "member",
+    "card": "sha256-3CrvqdrZvD_xa_B69HpH74b-EN5hUx9PMzTojW8xz1Q",
+    "ledger": "sha256-nudULFU7n84vd5fnWCpUe2BdoynEM474dZAGgYjnO-E"
+   },
+   "key": "did:key:zDnaep5HmdTHQtNe17ge8WoPThBjroHz4GWch3twtXCHTiF9D",
+   "sig": "_CeLKsC-sOGEe0_5I5bvjQP_Yx1CXj9XvF4i-Budyqpod_19pzWXgW1sRt7l7BUyeKphp9O1s-LJKzHZul31CQ",
+   "opened": {
+    "ledger": {
+     "salt": "T_uvn2_TIh0pfXHgnFvfHQ",
+     "balance": 0,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+    "kind": "open",
+    "seq": 1,
+    "prev": null,
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440004,
+    "role": "member",
+    "card": "sha256-v5toG2z8l4aBuwwmvEUmh4a52XPHGDg_Fhnuv_-FkNs",
+    "ledger": "sha256-X0EfQcABbbfVW_Y3afS6jywGUkV0JEFxGl59NOMVJ5E"
+   },
+   "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+   "sig": "-xcrN6Z4TV3UAV_mE8AK202A7oa3FIsV0Ext9_XgBT9E8Iap-Hh-aFWh8QgYP7W8ZI_1RrxiDCTBS4ezWlPQTQ",
+   "opened": {
+    "ledger": {
+     "salt": "tSi5DlYMM2SLAtwmAeZ0Wg",
+     "balance": 0,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "open",
+    "seq": 1,
+    "prev": null,
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440005,
+    "role": "member",
+    "card": "sha256-XXeG9v5d-7fNnP7PiIr4cqvJXluNd85sacxycSaeMoA",
+    "ledger": "sha256-7NAlvRtQ1cs_3840kx29fM5P6aHz9BbeHIr530vY5pU"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "xUekkRoUMG_yJe2yzTtjaMdovdemeO3tg9Z2JeLEvYkn8Bwij-ovBceas7qAm_mwwhZyxyzbqIZdeLrICCV9xQ",
+   "opened": {
+    "ledger": {
+     "salt": "IaOw_AXyTbJjLQjkZj3yzw",
+     "balance": 0,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "kind": "open",
+    "seq": 1,
+    "prev": null,
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440006,
+    "role": "member",
+    "card": "sha256-QefDDNbTzS3lZXc-AL5Y-4S4OdKZi05MWHjUf0Fvnac",
+    "ledger": "sha256-ni6uUTNknp6IgVn4YXuzFUQUSMQ3RFFKgDmLcZRgRdU"
+   },
+   "key": "did:key:zDnaenu4GS5YzSonPNKfCRQr1adhaMJV1whxUk72popv1wqZh",
+   "sig": "vJhz9CxZLREXCpxfPwz6nqgEx-Sj8RIEqWRdYvKRmF89sHR7JWVxkBi6TbC6wijR-NsKapEmLwZQXQSHC3M55w",
+   "opened": {
+    "ledger": {
+     "salt": "vK4Y3h5ZKAsD8nNBmFkyTw",
+     "balance": 0,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "407ab351-b0a8-442c-8150-0c69dda4d607",
+    "kind": "appoint",
+    "seq": 2,
+    "prev": "sha256-S4Rfu9BgHnbPe-MQnNfw8kKbK8al5h4HZldJHPUdK7g",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440007,
+    "stewards": [
+     "ef1d93da-9821-4479-8b33-9d4fd6d9f50f",
+     "8b154355-acd0-4f39-865c-2f9bd1f346b2"
+    ],
+    "ledger": "sha256-uZeKsn7XN-hek7PPM4VvzXw0BSS_9rHeepyKuJkH6Zs"
+   },
+   "key": "did:key:zDnaebvqKGjhrkMSCMBx7kHvj6uvDkwZ9zVLPSJvtS3pGb2Wh",
+   "sig": "LmNilyKRT9UOzu2I8oKfEQ7ERRwpsZAzfkZZI7Gm_HJ7XQPY0bBNPc1t5JHPhzlvPp-2MEyIkjdzZjJ1R_BH6w",
+   "opened": {
+    "ledger": {
+     "salt": "pLVhEiEJS9iClN3ZoRMkew",
+     "balance": 0,
+     "held": 0,
+     "limit": 3000
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+    "kind": "hold",
+    "seq": 2,
+    "prev": "sha256-OHB3V3nYDNtLwbVz3WQAmz490VJrhHndUKf-QrQ07PA",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440008,
+    "to": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "engagement_id": "dc9e3e68-902c-45db-86dd-9961066fc829",
+    "terms": {
+     "type": "time",
+     "minutes": 120,
+     "rate": 60
+    },
+    "expires_at": 1804032007,
+    "max": 126,
+    "cover": "sha256-sck1Nefu09H_5mxS5ld0hUo4KF5GSSX7iE1VlVtLGEs",
+    "ledger": "sha256-LvUHD86n0sT1Qnq2hdWVLJ4cttX66y0DPSb-vLU8ERk"
+   },
+   "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+   "sig": "YYolvYnCqdOzIljjT2cu6uA1L-kQwjTFOsR-cv86W3ML1koZr5c1GHFiu51Hr9SQAqXgIZlzuswnOThudGs4Hw",
+   "opened": {
+    "cover": {
+     "salt": "RSXwdXGhOvZqIYXAOD5P5A",
+     "amount": 0,
+     "allowance": null
+    },
+    "ledger": {
+     "salt": "-4GcS4ZtqNvCj8lNKK98mg",
+     "balance": 0,
+     "held": 126,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "claim",
+    "seq": 2,
+    "prev": "sha256-C0_taY-_TzDSSK410JLEYjriVQdEcxhXLdZt3M5rUk8",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440009,
+    "hold": "sha256-Y7XAmzGpoOk0Bmm3ow-vwCPM2_L8fP6r_EDJhJxh4Ds",
+    "minutes": 120,
+    "amount": 120,
+    "ledger": "sha256-I-i4FETPQ7WlsakacBjUI_aPR5EIMh3A5SF9jf_vbTw"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "0pmEqbt4rhm5-q_WK_QwoPUf5igcH4EWq1ydl5CE6TVAZX6qFsHR0TUyL6hLWBjYD3Eotfo1wA5OFOb_jDcEwQ",
+   "opened": {
+    "ledger": {
+     "salt": "UaWBcitB1LtZ0my2jHicvw",
+     "balance": 0,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+    "kind": "release",
+    "seq": 3,
+    "prev": "sha256-Y7XAmzGpoOk0Bmm3ow-vwCPM2_L8fP6r_EDJhJxh4Ds",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440010,
+    "hold": "sha256-Y7XAmzGpoOk0Bmm3ow-vwCPM2_L8fP6r_EDJhJxh4Ds",
+    "claim": "sha256-pgFLyfRkePIBKPISY1BfmkwUOjn4tPgvwuoYboL0r-A",
+    "amount": 120,
+    "ledger": "sha256-5QAFyzGIyWZzevNhiz4loxgIZ-Vb7txcqYhn9plxEbs"
+   },
+   "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+   "sig": "DhXPwCwcZ-b61ubZzKz40JWhbRstrk1byrIqOFFyuoRPOc9DjerV7uJG_-1Es0GmtOPx23kq3qxHdvRaGzfxtw",
+   "opened": {
+    "ledger": {
+     "salt": "InZCgxv_UkiMN438v7CsNw",
+     "balance": -126,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "receipt",
+    "seq": 3,
+    "prev": "sha256-pgFLyfRkePIBKPISY1BfmkwUOjn4tPgvwuoYboL0r-A",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440011,
+    "names": [
+     "sha256-m2Q4rtqld4Ul3eFWP6_g6_DCiMTuRc5Etzbcohsn_NM"
+    ],
+    "ledger": "sha256-tPFBsK1hw0lrUUmscIA7X8zA8tf74sr4Kxq3OpPvlTM"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "tsw5IoMlAux-SuZBZudu-sKeRPsaxoV2_gKtiTEurMklO1QSDD5xPQ7tfyNfIRLe7p1ZgeVdZzrNtMIpVyPJ2g",
+   "opened": {
+    "ledger": {
+     "salt": "NUa0bpIMLNkHhfMz7EnqQw",
+     "balance": 120,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "407ab351-b0a8-442c-8150-0c69dda4d607",
+    "kind": "receipt",
+    "seq": 3,
+    "prev": "sha256-CXNrNQFbo5shyt3WzdTntEYEcRC0yGTwgm9xLgnd6zA",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440012,
+    "names": [
+     "sha256-m2Q4rtqld4Ul3eFWP6_g6_DCiMTuRc5Etzbcohsn_NM"
+    ],
+    "by": "ef1d93da-9821-4479-8b33-9d4fd6d9f50f",
+    "ledger": "sha256-m55i9ePWxDYDyF5IDF9L1UYztavKYGnwW65LZJVOlOM"
+   },
+   "key": "did:key:zDnaevTud7kaYUw7HZbZo6MeCFA6zbenm9NG7RvEGFvR9LS6i",
+   "sig": "igHpmt2zN53YxMbbdabRWqpz7b5ACvc2u7P7LrhXYTtIb2C7KI7Ztra6Zi4dC36biI1nAGK9LUx5Yvtmq_agow",
+   "opened": {
+    "ledger": {
+     "salt": "xI0lTLouw6YcdZSK5cpGbQ",
+     "balance": 6,
+     "held": 0,
+     "limit": 3000
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "hold",
+    "seq": 4,
+    "prev": "sha256-lQwtB8GfihcrFQ3EorRGicwNPbAwWJ5Odt4n1NOljFw",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440013,
+    "to": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "engagement_id": "d5692ce5-1ab9-418d-8003-9466b22f6131",
+    "terms": {
+     "type": "goods",
+     "price": 30
+    },
+    "expires_at": 1804032012,
+    "max": 32,
+    "cover": "sha256-Dc53Uyn-udpprIh7SV7SfR1ELrwyVFWDlMz_5yZkiY0",
+    "ledger": "sha256-W247zeuoAr-QXKfSGYxgqZNlgiBJ3F8OO9eAZMz9Gy4"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "MDSr7biBYfK2zeUODKm71zx1nuzcdJh7gG-eslbXcGEX6JPcjGHx1rH23_LtLZ28I1MYAnOWJXhWGkm_64p1WA",
+   "opened": {
+    "cover": {
+     "salt": "gmRdWoyL9jNNTmnu8eQbIg",
+     "amount": 0,
+     "allowance": null
+    },
+    "ledger": {
+     "salt": "lDuE3qYnNt7J1LMSCXppMQ",
+     "balance": 120,
+     "held": 32,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "kind": "claim",
+    "seq": 2,
+    "prev": "sha256-idNmtl2izoTCrwu0j5S1Pd-ADSIwetuid_JcKlZoBH8",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440014,
+    "hold": "sha256-BIc0h4lN8dU_x6T2WJVAK6EsejyuYFF9fbqd5mOlQJI",
+    "amount": 30,
+    "ledger": "sha256-c3hI_m1FcUM_c14V9wl6RDdTAoXwl1JnpY7qIBm7glc"
+   },
+   "key": "did:key:zDnaenu4GS5YzSonPNKfCRQr1adhaMJV1whxUk72popv1wqZh",
+   "sig": "LnyBBQ_al4p5bBBJVqrluN1BJaQQm045K8Cb_WTEbqQW9ROAGHlLYvey9cegI-0_klgxjKq7__EFrORTQ-VElQ",
+   "opened": {
+    "ledger": {
+     "salt": "ovc0MUztfngs-HrXNUQUNA",
+     "balance": 0,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "release",
+    "seq": 5,
+    "prev": "sha256-BIc0h4lN8dU_x6T2WJVAK6EsejyuYFF9fbqd5mOlQJI",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440015,
+    "hold": "sha256-BIc0h4lN8dU_x6T2WJVAK6EsejyuYFF9fbqd5mOlQJI",
+    "claim": "sha256-bkeY4gJvwQLGi6w2jqn5_Z_K6GrpsuY5ZEjHo6T59VA",
+    "amount": 30,
+    "ledger": "sha256-EtDk4WwYAoEF3H6AievhtdN1zGfYPhfpzgmSMNy-v3g"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "XcVnI5OmOBh0zeFyr-Z6HqoRCzVRpxYaVL_d5P_HcCsUfcDNxUtBtB1NKX9oeJt5Mk-ipD9fFBX9DNbahAabug",
+   "opened": {
+    "ledger": {
+     "salt": "mpnU934rD2_aWuj5ZIYv-Q",
+     "balance": 88,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "kind": "receipt",
+    "seq": 3,
+    "prev": "sha256-bkeY4gJvwQLGi6w2jqn5_Z_K6GrpsuY5ZEjHo6T59VA",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440016,
+    "names": [
+     "sha256-6Exo7hmhIvJPjZuLxZqvL7xRahnIpucoaGJ0nvcf4Bw"
+    ],
+    "ledger": "sha256-nxRjeJ_U15kHIJ0zD3Rm7Xkx_caucRVd2y0TNsURG5c"
+   },
+   "key": "did:key:zDnaenu4GS5YzSonPNKfCRQr1adhaMJV1whxUk72popv1wqZh",
+   "sig": "tuI239-Nyc-ulDi8_QG3O7VSUX5gFgLKye0PdJGuR50_3EQ7n-Ii7ouVXMisb2h7SOmUio741ccgl-vOC_6zXA",
+   "opened": {
+    "ledger": {
+     "salt": "1QWe4KPQDH4HK4z2pJABZQ",
+     "balance": 30,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "407ab351-b0a8-442c-8150-0c69dda4d607",
+    "kind": "receipt",
+    "seq": 4,
+    "prev": "sha256--NZYbmxp2AWgpzwu1NTwnnW6TWUAKlHCNj_0I2eIM-o",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440017,
+    "names": [
+     "sha256-6Exo7hmhIvJPjZuLxZqvL7xRahnIpucoaGJ0nvcf4Bw"
+    ],
+    "by": "ef1d93da-9821-4479-8b33-9d4fd6d9f50f",
+    "ledger": "sha256-I30D3ru_nYEBUqyYgVNBlCfxvvXcGwT5Y7f2j8OFKD0"
+   },
+   "key": "did:key:zDnaevTud7kaYUw7HZbZo6MeCFA6zbenm9NG7RvEGFvR9LS6i",
+   "sig": "02hNpW1zR3w05GEjZcsCY-dMv9AhOG-T2POQ6RtTfYsnuFikXoQqF5MfqFK4jcr_jqVww0ktPTwrcHgQ6gt2lg",
+   "opened": {
+    "ledger": {
+     "salt": "G-tSu9w0oqqqS8xLw761Kw",
+     "balance": 8,
+     "held": 0,
+     "limit": 3000
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "gift",
+    "seq": 6,
+    "prev": "sha256-6Exo7hmhIvJPjZuLxZqvL7xRahnIpucoaGJ0nvcf4Bw",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440018,
+    "amount": 40,
+    "ledger": "sha256-a6YiOlzdTcgn7tSCZuUunQLSzbCvZbl2jFQwW3Bcgyo"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "wZUqKIJg3QUlp-2tQQab8WCuYSWubc-nYy0-0r_xQGZI9kvUwULXgq9Jos73OJ0BZ327aDH-5oFO_GtXUDm6Ew",
+   "opened": {
+    "ledger": {
+     "salt": "2W0X65JdrW7tvlc-j-gQRg",
+     "balance": 48,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "407ab351-b0a8-442c-8150-0c69dda4d607",
+    "kind": "receipt",
+    "seq": 5,
+    "prev": "sha256--MXWBAX4B7Go16niS-T0el3lUXEmFSX9u4Ngj_I2c1E",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440019,
+    "names": [
+     "sha256-ofXE793uaKlzIH9tbXr-ETdeF_5Gnz2bKdKdc-7ylA0"
+    ],
+    "by": "ef1d93da-9821-4479-8b33-9d4fd6d9f50f",
+    "ledger": "sha256-X1wR-0pDWyF8rd3SaNOs_SrWnUJSvY-3q8Qm9PUSZzY"
+   },
+   "key": "did:key:zDnaevTud7kaYUw7HZbZo6MeCFA6zbenm9NG7RvEGFvR9LS6i",
+   "sig": "F6i4UBBxjLL3X8jEwvXoA--2XKvQuJufbbE41RNw6eQ2ix--o1AcgTQp9d9GlXsVQxxMMsvOQXt0AhpiBM8csw",
+   "opened": {
+    "ledger": {
+     "salt": "8lHvtEqb254fVF9us84NWQ",
+     "balance": 48,
+     "held": 0,
+     "limit": 3000
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "407ab351-b0a8-442c-8150-0c69dda4d607",
+    "kind": "allowance",
+    "seq": 6,
+    "prev": "sha256-qxKa-RhIpDDgRWfyVpAQaETBb78vioTlOCljHw6IkqM",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440020,
+    "amount": 200,
+    "expires_at": 1809216019,
+    "by": "8b154355-acd0-4f39-865c-2f9bd1f346b2",
+    "ledger": "sha256-7o-ABMiid3sJbEWhpL3jI67fRtrEgolJHJ7KmpM5okI"
+   },
+   "key": "did:key:zDnaep5HmdTHQtNe17ge8WoPThBjroHz4GWch3twtXCHTiF9D",
+   "sig": "QM72RaDHZYt6rANB-L1MFXQG-laP2zgi8_0pgtSSobl_YBRLNrlgnYQ8Zrgadeq_KkJNl8zvhBTj-wJsMidEaA",
+   "opened": {
+    "ledger": {
+     "salt": "nKllRc6LcIFLeneIRIhMGg",
+     "balance": 48,
+     "held": 200,
+     "limit": 3000
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "ef1d93da-9821-4479-8b33-9d4fd6d9f50f",
+    "kind": "limit",
+    "seq": 2,
+    "prev": "sha256-iGtdReHrgYNZarKYFm-0BkyR3QDexTRc3PWXuPGGqJg",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440021,
+    "target": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "limit": 900,
+    "until": 1806624020,
+    "ledger": "sha256-8zzFuMf1fTRQ80NO65Amb7jNYsxiIN2ZHAhIPtL3MBM"
+   },
+   "key": "did:key:zDnaevTud7kaYUw7HZbZo6MeCFA6zbenm9NG7RvEGFvR9LS6i",
+   "sig": "JIocNpqyDiUZCNf14nEa0Ga8-0zbwNyfviuSJrN9oYU0hx3CneMtBZ_P-ppWzvLW-SJT7OOVhSgtZsFh0e3k7Q",
+   "opened": {
+    "ledger": {
+     "salt": "czxBNlhpw77BlP3U-FZ22g",
+     "balance": 0,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+    "kind": "hold",
+    "seq": 4,
+    "prev": "sha256-m2Q4rtqld4Ul3eFWP6_g6_DCiMTuRc5Etzbcohsn_NM",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440022,
+    "to": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "engagement_id": "f1661976-f3d1-417d-828f-968e662e5144",
+    "terms": {
+     "type": "time",
+     "minutes": 420,
+     "rate": 60
+    },
+    "expires_at": 1804032021,
+    "max": 441,
+    "cover": "sha256-W2Q_EC2bvXgAf3-Za4k0XHG1qZ7DfYQUiUGUmxiamrs",
+    "ledger": "sha256-cD0Y4H3oCUrshwKhnm2a8xFVCltTCab_2DHT1LMazaI"
+   },
+   "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+   "sig": "0NcTMIkn2bpn3iIxidU-r6zV-kpR3A4iAozADb6N4Aw9a4x-sY_F8Jv_ci8YUFuTm9sT8mt2ZquDYur8yikpwQ",
+   "opened": {
+    "cover": {
+     "salt": "sZPHtYNWBy3RtxGKlvzhtQ",
+     "amount": 0,
+     "allowance": null
+    },
+    "ledger": {
+     "salt": "Vp-3tkA-944xmRt7naN8dA",
+     "balance": -126,
+     "held": 441,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+    "kind": "hold",
+    "seq": 5,
+    "prev": "sha256-pxhPvTwdqp2nVgyBcdOm0VB3pRJRl2O2H_sbrFc8pVo",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440023,
+    "to": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "engagement_id": "23a9f91d-71b3-4388-896e-e2c320f82fd7",
+    "terms": {
+     "type": "time",
+     "minutes": 60,
+     "rate": 60
+    },
+    "expires_at": 1804032022,
+    "max": 63,
+    "cover": "sha256-rYJdHjx5b7AXYeD2q3_SN9F0UNzlRdSApYvAi-ajBd8",
+    "ledger": "sha256-IdWPC3an_c-Oa3pwyDlrzdS5GQIlWNu_tphrbCKshaI"
+   },
+   "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+   "sig": "ygNAHikb3M5f1vHynF2YlnLxcwHBO-qbzKiDRZsmV6YZ1uuA7bOgEIiimcBWNVL4LWpDmj857GI-t8_dTX6ovg",
+   "opened": {
+    "cover": {
+     "salt": "1nfUCAYzjsOk3rcyPLOHZQ",
+     "amount": 30,
+     "allowance": "sha256-3GupUi18qAqGIFhryYoZG2RT2zUosN3AWNH1a_lwNIk"
+    },
+    "ledger": {
+     "salt": "D5tu1fFq2WAvBqFelIfDvw",
+     "balance": -126,
+     "held": 474,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "claim",
+    "seq": 7,
+    "prev": "sha256-ofXE793uaKlzIH9tbXr-ETdeF_5Gnz2bKdKdc-7ylA0",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440024,
+    "hold": "sha256-Mt6BbohWY86XyTnC1floimF95q6fwyzNjxDcbPD1I5s",
+    "minutes": 60,
+    "amount": 60,
+    "ledger": "sha256-B1s0SQreWvWnrTxaOvQOW6JGMAkSALEuXN56XsmCD6M"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "EBOQ_2oAhaCI_2MyPGRLnepTwFSIT4JENiEQ2QbmysF_KDJIwFeo7dH989JO4P3LwxOjMiWox1AZxzlvxvcS0g",
+   "opened": {
+    "ledger": {
+     "salt": "Dm6hqG6CjgiiHmbfQvNt6w",
+     "balance": 48,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+    "kind": "release",
+    "seq": 6,
+    "prev": "sha256-Mt6BbohWY86XyTnC1floimF95q6fwyzNjxDcbPD1I5s",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440025,
+    "hold": "sha256-Mt6BbohWY86XyTnC1floimF95q6fwyzNjxDcbPD1I5s",
+    "claim": "sha256-4hOS4h5Ld5V690sRE4L2j07CL9NGZrtmeHb9GTn3ZWI",
+    "amount": 60,
+    "ledger": "sha256-nzOue1W5wGqNWZY9n1w_yXSFJzY9dhod-5PF9mj-bZo"
+   },
+   "key": "did:key:zDnaer8iofWzFSiHNVfiW25Chb1MRTMDiFdWFwqeHSJ7bsGtk",
+   "sig": "vSgeXtUpuZlq0558CB6yGXZJKiJPnfgivq59-ngzDCx18EsP6poZRfXfq897b-F7-s6D12WCNG6eLgO8aeWuEg",
+   "opened": {
+    "ledger": {
+     "salt": "W8CghO_jKpQdw6Pxm_wb6Q",
+     "balance": -159,
+     "held": 441,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "receipt",
+    "seq": 8,
+    "prev": "sha256-4hOS4h5Ld5V690sRE4L2j07CL9NGZrtmeHb9GTn3ZWI",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440026,
+    "names": [
+     "sha256-YQ6lftHo48TJucmc_MCIjwOBhPspsvmmlkKP2paSRX8"
+    ],
+    "ledger": "sha256-XXYZbCRJRiJnPoXVVOe9ErjJ0yCqjbrKMhzoFKQC1gE"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "y5YpBxnRZ1DecLn0bv1-iMb_aZCQ7tgI_Y5ZvnTSvLtt_vP1BrI1qmlfE3COmQEKtukPX6L5qjk9XqcnYQdzFg",
+   "opened": {
+    "ledger": {
+     "salt": "4S_FibdFaFXtqXViCCUWYA",
+     "balance": 108,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "407ab351-b0a8-442c-8150-0c69dda4d607",
+    "kind": "receipt",
+    "seq": 7,
+    "prev": "sha256-3GupUi18qAqGIFhryYoZG2RT2zUosN3AWNH1a_lwNIk",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440027,
+    "names": [
+     "sha256-YQ6lftHo48TJucmc_MCIjwOBhPspsvmmlkKP2paSRX8"
+    ],
+    "by": "ef1d93da-9821-4479-8b33-9d4fd6d9f50f",
+    "ledger": "sha256-E5Zxw-hj2LnfuCnjM5C-1eM6TloGgfNt5vkAH8MIfL4"
+   },
+   "key": "did:key:zDnaevTud7kaYUw7HZbZo6MeCFA6zbenm9NG7RvEGFvR9LS6i",
+   "sig": "ciVrs8mko2vHTYeY5rK6kAnVqrFG5vvtJvOY5Hg6QEdLiTJsfWliiDxYjwEwMK-0utdVXpnSMSY6TwtepgTxmA",
+   "opened": {
+    "ledger": {
+     "salt": "hkpy7H46mQx69RPJoqB0bg",
+     "balance": 21,
+     "held": 170,
+     "limit": 3000
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "hold",
+    "seq": 9,
+    "prev": "sha256-Y01XYpf-LPD4w0DTdJR83q66PrVqCbD9Ip60Zro6IUY",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440028,
+    "to": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "engagement_id": "1bf35989-5168-4233-8f29-2187bb970934",
+    "terms": {
+     "type": "time",
+     "minutes": 60,
+     "rate": 60
+    },
+    "expires_at": 1804032027,
+    "max": 63,
+    "cover": "sha256-lq51_y6tcL_zpeEZ9i_gWfvhNcQzwNWlEA6mA0DzMRc",
+    "ledger": "sha256-W2pnuqPP5ETlC5TvOm3I_ES5jEbAl6Dr14KJ0iIHOUw"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "-vQKmt-F9KSv2XWmC3LrxrACaVmIPYGLDY0lyW53a58Y36ycD2ZhgeikaAJAL6RhXIe2oiRavepoxowYO10ZHg",
+   "opened": {
+    "cover": {
+     "salt": "qzHX78gKFWOVQVr6rAV6BQ",
+     "amount": 0,
+     "allowance": null
+    },
+    "ledger": {
+     "salt": "kDKDIl9FKaIvCjzTYjE3TA",
+     "balance": 108,
+     "held": 63,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "kind": "claim",
+    "seq": 4,
+    "prev": "sha256-jfbu0pMYcTyVDhGEqreUK_jP74sVaP_xNE4Ke4LJ4UA",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440029,
+    "hold": "sha256-LmdHZ8zqTM9-nnZWnBZNJkqyZKmymioPwKMlTkIHcrc",
+    "minutes": 60,
+    "amount": 60,
+    "ledger": "sha256-wcsFVlmWabSJU6dtgQyoW8-aZyiAmOonrCD1MABfqXU"
+   },
+   "key": "did:key:zDnaenu4GS5YzSonPNKfCRQr1adhaMJV1whxUk72popv1wqZh",
+   "sig": "jXK8A14z-6Xlb1KclVc_WsojJES1ieO_9Z2ZPEIN-Icee5lkPH-hEAX3FK1bOEKcz1o5nJefnZAF2BxaDujOeg",
+   "opened": {
+    "ledger": {
+     "salt": "UGYtEpQ00KyPhJcSJnLacQ",
+     "balance": 30,
+     "held": 0,
+     "limit": 900
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "8b154355-acd0-4f39-865c-2f9bd1f346b2",
+    "kind": "release",
+    "seq": 2,
+    "prev": "sha256-d2oDxulHXN3d_-rhvGlgzlFpwMl8c-1m9CMxGUnM0zg",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440030,
+    "hold": "sha256-LmdHZ8zqTM9-nnZWnBZNJkqyZKmymioPwKMlTkIHcrc",
+    "claim": "sha256-fQjOy820QKH-iLqD8Wj4qdpQgVpaSEYAI9S8qD4AcPo",
+    "amount": 45,
+    "ledger": "sha256-zymsGaFnWbnQIzIfDpZA4tOV05ao36RSttyfY5w5dJU"
+   },
+   "key": "did:key:zDnaep5HmdTHQtNe17ge8WoPThBjroHz4GWch3twtXCHTiF9D",
+   "sig": "pm-2RV-b1SKBPjFmbhMF4kZQPPd5bPVMgD2w1ETkO9B0QgImkVwqotGxyx6X7dbuvi7IZPACyOMd2S7IsSLmfA",
+   "opened": {
+    "ledger": {
+     "salt": "hm2n3hgw101-1wwZeR441g",
+     "balance": 0,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "receipt",
+    "seq": 10,
+    "prev": "sha256-LmdHZ8zqTM9-nnZWnBZNJkqyZKmymioPwKMlTkIHcrc",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440031,
+    "names": [
+     "sha256-omxWxM6riEqcVoRN0dBVNIW6DiI8T3alrD6zPwLMo6A"
+    ],
+    "ledger": "sha256-5OwGWDHucfMz6-t04leG7erUMW401MuUU8x08J71_Ms"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "xOG5BQDBe3cy9WQgXiN1IzxTREtyej1OBXVNFWu9reEdQr-Qk6zXl6yfJ-Goo9Wd2ID4osx7Hux9QZPHYMSutg",
+   "opened": {
+    "ledger": {
+     "salt": "aKL6yDdkqxGToG5VQxvn4A",
+     "balance": 61,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "kind": "receipt",
+    "seq": 5,
+    "prev": "sha256-fQjOy820QKH-iLqD8Wj4qdpQgVpaSEYAI9S8qD4AcPo",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440032,
+    "names": [
+     "sha256-omxWxM6riEqcVoRN0dBVNIW6DiI8T3alrD6zPwLMo6A"
+    ],
+    "ledger": "sha256-wVwYnX5abO8mVO5ba8toBDSVdYK5Ej-zENtHIcbnjYc"
+   },
+   "key": "did:key:zDnaenu4GS5YzSonPNKfCRQr1adhaMJV1whxUk72popv1wqZh",
+   "sig": "zzfe96hfHVaUqSH6aNkO91sPoJmbTfITtyqMDukVHsRQMGXlnXKS9Bj-Egm0VGb6FC8ehUJcQZE0_ttkseDagQ",
+   "opened": {
+    "ledger": {
+     "salt": "RPwqn0usE9u2dAhx9GE-bQ",
+     "balance": 75,
+     "held": 0,
+     "limit": 900
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "407ab351-b0a8-442c-8150-0c69dda4d607",
+    "kind": "receipt",
+    "seq": 8,
+    "prev": "sha256-S0HvTMy1-TenEtL5bZZVzDOA2fKTlGgczhw0zN4rf-g",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440033,
+    "names": [
+     "sha256-omxWxM6riEqcVoRN0dBVNIW6DiI8T3alrD6zPwLMo6A"
+    ],
+    "by": "ef1d93da-9821-4479-8b33-9d4fd6d9f50f",
+    "ledger": "sha256-wrgftNK_SqxQcyT1qwRT4Pk1rtl-Op6JTRLTgRc1PnM"
+   },
+   "key": "did:key:zDnaevTud7kaYUw7HZbZo6MeCFA6zbenm9NG7RvEGFvR9LS6i",
+   "sig": "syGJerNRXNDguE28iOi_6mffAprHcGbDzHYj410rsxQE5my4YS2iYyw3frKJwdUS01_UyCuEMBPEa-qfi1DPMw",
+   "opened": {
+    "ledger": {
+     "salt": "FF-LAfWSN-VZ5aycX7y2RQ",
+     "balance": 23,
+     "held": 170,
+     "limit": 3000
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "hold",
+    "seq": 11,
+    "prev": "sha256-qIF0bPAG7saT_cFyBCDtqQdtYRl-l5GJVWZtuyBUgHU",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440034,
+    "to": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "engagement_id": "9b36c1cd-9a37-4b11-8bd1-23513e877065",
+    "terms": {
+     "type": "time",
+     "minutes": 20,
+     "rate": 60
+    },
+    "expires_at": 1804032033,
+    "max": 21,
+    "cover": "sha256-_TKSqEmapNJRGFsZv6t9koqoNiW7w7IWZRMyc0WqIH0",
+    "ledger": "sha256-_ctSWFHdc4UtdCBnI37IGKdRIiLGnUmFGVDJ4Lju4TE"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "fDkLKJ3FdMkt5ewTjXySMTPJl7OJ5V3-CEP1ndmjEH985LdfDNF1ILYdBkFjX121oBjw3DdEi8iUDy0kb7bPUA",
+   "opened": {
+    "cover": {
+     "salt": "ciahB4pZvKhv6-AGFxuFVA",
+     "amount": 0,
+     "allowance": null
+    },
+    "ledger": {
+     "salt": "xeCuEMqCBySgtMds7CpsMg",
+     "balance": 61,
+     "held": 21,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "kind": "cancel",
+    "seq": 6,
+    "prev": "sha256-iodNT89Fh-hqMfDXW1sHojiY3UUEu5NPcQU8pVeKN1w",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440035,
+    "hold": "sha256-zR_P1p7MYiGKf3-PJBev-WSSM28Xn7YQeM1vWJ3R8hg",
+    "ledger": "sha256-TunyBx0n8_VAeeCgHENaPtXFWH0fDA3ayH_z-boEKWk"
+   },
+   "key": "did:key:zDnaenu4GS5YzSonPNKfCRQr1adhaMJV1whxUk72popv1wqZh",
+   "sig": "1f59PmOTRPqDpd8M1xVOUScw3jA8WvgAs2p0K8c_qodtQF-7FfJmF5_ECaX4EIDiQlylKTWuYIfPvOb2STt9Bg",
+   "opened": {
+    "ledger": {
+     "salt": "_bMsWGrxvzenIvcdLs16_Q",
+     "balance": 75,
+     "held": 0,
+     "limit": 900
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "receipt",
+    "seq": 12,
+    "prev": "sha256-zR_P1p7MYiGKf3-PJBev-WSSM28Xn7YQeM1vWJ3R8hg",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440036,
+    "names": [
+     "sha256-eUWbbSuu5D8b-69v8Fqou9Pgcy_ZPID3LSRdBCAzzs4"
+    ],
+    "ledger": "sha256-NWldDUgO97pZOSoJnuwySB6lDjIMpwEs2RC9rEVTYTg"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "Yi0-YM_wZpuGMRrg4ILsQ5TMgQwUMFkjMnVg7Hetsf4P289bzFarQIe7jMb7qdfXa9JDOuc5hTuCSjS3u_x-mw",
+   "opened": {
+    "ledger": {
+     "salt": "of0hC4rDZiriGWbeRKzPjg",
+     "balance": 61,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "hold",
+    "seq": 13,
+    "prev": "sha256-yN8HWshmM4qlnHnGhu2zUlIXQDkzYdVGrwXCsA4IKBU",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801440037,
+    "to": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "engagement_id": "dcd9ccbf-0993-4be6-89fd-6fdfedc9a4d1",
+    "terms": {
+     "type": "time",
+     "minutes": 25,
+     "rate": 60
+    },
+    "expires_at": 1801872036,
+    "max": 26,
+    "cover": "sha256-Y52k92BlE_DEDwaNkP48NXXDHi-LqIj-WJ1miQYmzB0",
+    "ledger": "sha256-AE7-t0NUF7I8pIpRYFEl-CKruDbWLXl5jJ62fuc3Kv4"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "O4SuCWZJWJCVVRFylRqda-6P2__n4F2j835zWA3uHspw3h9KlMC5IMlSiGopjDSZ_V16s-izGYANM9X01VVUrg",
+   "opened": {
+    "cover": {
+     "salt": "gMkImm51gsFSKM3eeeBmmA",
+     "amount": 0,
+     "allowance": null
+    },
+    "ledger": {
+     "salt": "as1cfzokLZna8pVuKQ3lpQ",
+     "balance": 61,
+     "held": 26,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "receipt",
+    "seq": 14,
+    "prev": "sha256-c50LkeoqmHFAMw_s4-72RtFSzJI_E_XawlfnHwv3dxI",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801958438,
+    "names": [
+     "sha256-c50LkeoqmHFAMw_s4-72RtFSzJI_E_XawlfnHwv3dxI"
+    ],
+    "ledger": "sha256-yCA_1DXXLCvbwVHKMaFD5cS59aAS3g3qvAa4P8M51yA"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "UebiPjf_f49H2tWks8ltfowIukd1rrjInA9SKVuQ2hw949BwWCrHb9GvLa741aW45W4vtXHOoWahbdjckXhQKw",
+   "opened": {
+    "ledger": {
+     "salt": "g9sXz6h1p7P9WXl5-tAjEg",
+     "balance": 61,
+     "held": 0,
+     "limit": 600
+    }
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+    "kind": "rekey",
+    "seq": 15,
+    "prev": "sha256-JEGQxEuuvADFNABoyJ2BH0Hqms67mDWW5UAOkSYPAm4",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801958439,
+    "new_key": "did:key:zDnaeZP1tj3959rdP8JLQqjS23MHmNapN3NJbgXc9BpGbXkNi",
+    "ledger": "sha256-HwF3H4P9hyinV227gGscIPNwCnnUYXQ9pfaqwSJPu_c"
+   },
+   "key": "did:key:zDnaebdgEVfbCTXxvWWmTKEoUvqRPY9vsLCuzidhu6GuAYLzg",
+   "sig": "7tb5bdHL-QF5PFfOSL6zhdz3KneqR042Wt3-wfbuXspZT0_mCOyEU2MYWU06bgkJEW_69DgrxdmG1sL2-JI05A",
+   "opened": {
+    "ledger": {
+     "salt": "Rn6CXSQqY65gyPyd3gdxxA",
+     "balance": 61,
+     "held": 0,
+     "limit": 600
+    }
+   },
+   "cosign": {
+    "key": "did:key:zDnaeZP1tj3959rdP8JLQqjS23MHmNapN3NJbgXc9BpGbXkNi",
+    "sig": "3pdzs0k9cPxbo-7dawGluzpm4EfyjmVJAt1BUVx72xtkweZD7MJmMl5pQ-mp15ERDy4pJKsZswDHEL3D1K3XUw"
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "f1f85e4e-baea-4644-8483-5c7dac19cf76",
+    "kind": "rekey",
+    "seq": 7,
+    "prev": "sha256-eUWbbSuu5D8b-69v8Fqou9Pgcy_ZPID3LSRdBCAzzs4",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1801958440,
+    "new_key": "did:key:zDnaex8Zbd7FhPBACuVivAZAWXgxpT87fK1XdDEJZBjeWqDfm",
+    "restored_by": "ef1d93da-9821-4479-8b33-9d4fd6d9f50f",
+    "ledger": "sha256-TK-gOkRaM1BQzT4Z75TXRzqiWKEGVHjTqdOOGPjtuBw"
+   },
+   "key": "did:key:zDnaex8Zbd7FhPBACuVivAZAWXgxpT87fK1XdDEJZBjeWqDfm",
+   "sig": "zsOXP0W-Zwl9zfsd6zrd1DtGyzB2G_b2PJrhgaXIC11zkikeUbu2fA7gd2qYmwm_aoEyEBV58nksOkVZkSebjQ",
+   "opened": {
+    "ledger": {
+     "salt": "DWgDUqnkuNvn62O7x-R2Sw",
+     "balance": 75,
+     "held": 0,
+     "limit": 900
+    }
+   },
+   "cosign": {
+    "key": "did:key:zDnaevTud7kaYUw7HZbZo6MeCFA6zbenm9NG7RvEGFvR9LS6i",
+    "sig": "Tw08Kw9P-EMqlRdPHInqIkAZGK_jmZHR3r7xv_H8Gtcu9omYCHWmvagUurMPMTwyNxPnrybpwztno0WcGNnhMw"
+   }
+  },
+  {
+   "act": {
+    "v": "fascia-act/1",
+    "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+    "account": "407ab351-b0a8-442c-8150-0c69dda4d607",
+    "kind": "close",
+    "seq": 9,
+    "prev": "sha256-hV9kEL1AHW2W2ciLpm2-jcWwNaoYufDyVttg-pxFthw",
+    "policy": "sha256-hion57PJagIP3zPJCSRwf34qI0aFxjhWJDpmtMOeBhg",
+    "at": 1805414441,
+    "target": "923c9cdf-412c-424c-85bf-d2762aa11b47",
+    "ledger": "sha256-bMX8UCDjNJNSKlhPZoIFqtDbQRHxE49SYacqF1KAqL8"
+   },
+   "key": "did:key:zDnaebvqKGjhrkMSCMBx7kHvj6uvDkwZ9zVLPSJvtS3pGb2Wh",
+   "sig": "MTOz6fvv1-9Jq70afcZHlhPfWunJv7mtfg3S4kh7669De8I-kT0iLuJqe2Qq2WxnMvtklYmuiREUzDNYw5fV6w",
+   "opened": {
+    "ledger": {
+     "salt": "wKzI9JJmJ_1T9DhF41NwJQ",
+     "balance": -136,
+     "held": 170,
+     "limit": 3000
+    }
+   }
+  }
+ ],
+ "expect": {
+  "sum": 0,
+  "accounts": {
+   "407ab351-b0a8-442c-8150-0c69dda4d607": {
+    "balance": -136,
+    "held": 170,
+    "seq": 9,
+    "head": "sha256-SUFApPszc26BH3BydzBWgfbF5Sk75msVRdGy7RgWLZs",
+    "closed": false
+   },
+   "ef1d93da-9821-4479-8b33-9d4fd6d9f50f": {
+    "balance": 0,
+    "held": 0,
+    "seq": 2,
+    "head": "sha256-z37pasqBTZKfmWLtY371TVxSOUsRV3v2dAjL10SbkZU",
+    "closed": false
+   },
+   "8b154355-acd0-4f39-865c-2f9bd1f346b2": {
+    "balance": 0,
+    "held": 0,
+    "seq": 2,
+    "head": "sha256-omxWxM6riEqcVoRN0dBVNIW6DiI8T3alrD6zPwLMo6A",
+    "closed": false
+   },
+   "923c9cdf-412c-424c-85bf-d2762aa11b47": {
+    "balance": 0,
+    "held": 0,
+    "seq": 6,
+    "head": "sha256-YQ6lftHo48TJucmc_MCIjwOBhPspsvmmlkKP2paSRX8",
+    "closed": true
+   },
+   "6c9beba5-8ad5-4817-8d31-da65a8847509": {
+    "balance": 61,
+    "held": 0,
+    "seq": 15,
+    "head": "sha256-uGF4gNmYHrVJAR4XMwtQNaY8rT8QLPaowqMzR8PLsOA",
+    "closed": false
+   },
+   "f1f85e4e-baea-4644-8483-5c7dac19cf76": {
+    "balance": 75,
+    "held": 0,
+    "seq": 7,
+    "head": "sha256-m9sZMVSSGqdKBKW5JABnKvcgE3IlJPOza_BYFbsyb3A",
+    "closed": false
+   }
+  },
+  "checkpoint": {
+   "v": "fascia-act-checkpoint/1",
+   "community_id": "b3ce30f8-8139-4e8a-8e46-6b6231d22343",
+   "at": 1805414441,
+   "entries": 42,
+   "accounts": 6,
+   "log": "sha256-cBtDh1I-ySwezthuO_bW2wqKAfbVzoNIjkcYZyZxH-0",
+   "root": "_6LL6kyu32x5MRUtDR3a7Lak6Y8W9bYNMnuDUH_nByg"
+  },
+  "proof": {
+   "account": "6c9beba5-8ad5-4817-8d31-da65a8847509",
+   "seq": 15,
+   "head": "sha256-uGF4gNmYHrVJAR4XMwtQNaY8rT8QLPaowqMzR8PLsOA",
+   "path": [
+    {
+     "side": "left",
+     "hash": "ghrXiUD_9i5wPjz-T_TFOWRoXeIQJSEG2zENv6501xc"
+    },
+    {
+     "side": "right",
+     "hash": "s3ncZ-_BSj2DVKWt1aqHWbxWh5gJdc6T1EWmzUlxHDI"
+    },
+    {
+     "side": "right",
+     "hash": "WfouBpJDmwuy6STvZcU6WhskEwvtbxVRJ6Emswr3s4k"
+    }
+   ]
+  }
+ }
+}

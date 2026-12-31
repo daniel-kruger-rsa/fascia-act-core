@@ -1,0 +1,8 @@
+{
+  "name": "act-sealed-trial",
+  "private": true,
+  "description": "A trial, not for use: ACT amounts that a register can check and not read.",
+  "type": "module",
+  "scripts": { "test": "node --test test/*.test.js", "measure": "node measure.js" },
+  "dependencies": { "@noble/ciphers": "2.4.0", "@noble/curves": "2.4.0", "@noble/hashes": "2.4.0" }
+}
